@@ -1863,5 +1863,14 @@
     "video": "kaia/012-reel-kaia-06-shush-result.mp4",
     "project": "Kaia",
     "account": "ai.shotbreakdowns"
+  },
+  "CARDPONT:cardpont-foto-24": {
+    "wanneer": "2026-11-29T17:00:09.908Z",
+    "media": "17886958902529800",
+    "beelden": [
+      "cardpont/019-cardpont-foto-24.jpg"
+    ],
+    "project": "Cardpont",
+    "account": "cardpont.offload"
   }
 }
