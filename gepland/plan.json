@@ -1,5 +1,5 @@
 {
-  "gemaakt": "2026-11-30T14:59:16.882Z",
+  "gemaakt": "2026-11-30T14:59:32.378Z",
   "posts": [
     {
       "id": "CARDPONT:PRE 4 · Your folders, on every drive",
@@ -851,6 +851,20 @@
       "cover": "kaia/005-reel-kaia-09-chimney-curious-thumbnail.jpg",
       "vinger": "1izjnvx",
       "oudId": "reel-kaia-09-chimney-curious",
+      "project": "Kaia",
+      "account": "KAIA",
+      "username": "ai.shotbreakdowns"
+    },
+    {
+      "id": "KAIA:reel-kaia-magi-18-frozen",
+      "naam": "MAGI-2 vs Seedance: Frozen Explosion",
+      "wanneer": "2026-12-01T19:00:00+01:00",
+      "caption": "Comment 'MAGI' and I'll send you the step by step.\n\nSame 3D blockout from moviepr3p.com, same three sheets, same prompt. One render in MAGI-2, one in Seedance 2.5. An FPV drone dives onto two speedboats, a third one cuts in and everything blows up. Time freezes, the camera circles the guy hanging in mid-air, then follows him down into the lake. 22 seconds, one take. MAGI-2 follows that move just as well.\n\nThe difference is the bill. 22 seconds at 1080p costs $1.76 on MAGI-2 and $25.08 on Seedance. The blockout took 10 tweaks in MoviePr3p, so €1.90.\n\n#aivideo #aifilmmaking #magi2 #seedance #higgsfield #moviepr3p #aivideotips #aivideogeneration #aifilm #generativevideo #previs #filmmaking #aicinema #3dblockout #cameramovement #fpvdrone #fpv #aitools #texttovideo #aishortfilm #cinematography #filmmakers #aiworkflow #vfx #aiartist #videoproduction #behindthescenes #speedboat #actionscene #aicreator",
+      "beelden": [],
+      "video": "kaia/006-reel-kaia-magi-18-frozen.mp4",
+      "cover": "kaia/006-reel-kaia-magi-18-frozen-thumbnail.jpg",
+      "vinger": "jdte6c",
+      "oudId": "reel-kaia-magi-18-frozen",
       "project": "Kaia",
       "account": "KAIA",
       "username": "ai.shotbreakdowns"
