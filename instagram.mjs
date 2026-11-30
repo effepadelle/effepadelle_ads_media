@@ -236,6 +236,12 @@ async function doosMetTags(user, velden, token) {
   }
 }
 
+/* Wie als bijdrager (collab) wordt uitgenodigd, per post-id. */
+function bijdragersVoor(id) {
+  const alle = lees(path.join(HIER, "bijdragers.json"), {});
+  return (Array.isArray(alle[id]) ? alle[id] : []).map((n) => String(n).replace(/^@/, "").trim()).filter(Boolean).slice(0, 3);
+}
+
 /* trial in het plan: "auto" of "handmatig". Iets anders telt niet als
    trial, en dan ook niet stilletjes als gewone reel: zie aanDeBeurt. */
 function trialStrategie(t) {
@@ -282,7 +288,20 @@ async function plaats(post, cred) {
     }
     // Bij een reel alleen de naam: een plek erbij geeft een fout.
     if (namen.length) velden.user_tags = JSON.stringify(namen.slice(0, 20).map((u) => ({ username: u })));
-    const doos = await doosMetTags(user, velden, token);
+    /* Bijdragers (collab): staan per post-id in bijdragers.json naast dit
+       script, want plan.json schrijft de planner bij elke Zet klaar opnieuw.
+       Zij krijgen een uitnodiging; na accepteren staat de reel ook op hun
+       profiel. Weigert Instagram het, dan gaat de reel zonder. */
+    const bij = bijdragersVoor(post.id);
+    if (bij.length) { velden.collaborators = JSON.stringify(bij); log("  bijdrager: @" + bij.join(", @")); }
+    let doos;
+    try { doos = await doosMetTags(user, velden, token); }
+    catch (err) {
+      if (!velden.collaborators) throw err;
+      log("  bijdrager geweigerd (" + String(err.message).split("\n")[0] + "), nu zonder");
+      delete velden.collaborators;
+      doos = await doosMetTags(user, velden, token);
+    }
     await wachtOpDoos(doos.id, token, FILM);
     const uit = await meta(user + "/media_publish", { creation_id: doos.id }, "POST", token);
     return uit.id;
