@@ -1,5 +1,5 @@
 {
-  "gemaakt": "2026-11-30T14:59:48.838Z",
+  "gemaakt": "2026-11-30T16:44:00.356Z",
   "posts": [
     {
       "id": "CARDPONT:PRE 4 · Your folders, on every drive",
@@ -786,15 +786,15 @@
       "username": "rokufilms"
     },
     {
-      "id": "KAIA:reel-kaia-voice-01-the-oner",
-      "naam": "Seedance vs MAGI-2: The Oner",
-      "wanneer": "2026-11-30T17:00:00+01:00",
-      "caption": "Comment 'VOICE' for the breakdown and tips, I'll DM you the step by step.\n\nFour people at a round table, the camera in the middle, no cuts, only whip pans to whoever talks. Same 3D blockout from moviepr3p.com, same four character sheets, same prompt. One render in MAGI-2, one in Seedance 2.5. Both nail every whip, every line and the dopey stare at the end. But listen: Seedance still sounds better. The voices feel like real people talking, which is why you're hearing Seedance here.\n\nThe catch is the bill: 16 seconds at 1080p costs $1.28 on MAGI-2 and $18.24 on Seedance. So only need visuals? MAGI-2. Real voices and dialogue? Make cheap 480p drafts in Seedance until it feels right, then upscale that one take to 1080p.\n\n#aivideo #aifilmmaking #magi2 #seedance #higgsfield #moviepr3p #aivideotips #aivideogeneration #aifilm #generativevideo #previs #filmmaking #aicinema #3dblockout #cameramovement #whippan #oner #aitools #texttovideo #aishortfilm #cinematography #filmmakers #aiworkflow #comedysketch #deadpan #videoproduction #behindthescenes #aicomedy #aicreator #filmcrew",
+      "id": "KAIA:reel-kaia-magi-22-slide",
+      "naam": "MAGI-2 vs Seedance: Slide",
+      "wanneer": "2026-12-01T11:00:00+01:00",
+      "caption": "Comment 'MAGI' and I'll send you the step by step.\n\nSame 3D blockout from moviepr3p.com, same three sheets, same prompt. One render in MAGI-2, one in Seedance 2.5. The camera rides a steel spiral slide down from an office mezzanine, one full turn, shoots out the end and stops on a safety inspector with a stopwatch. MAGI-2 follows that move just as well.\n\nThe difference is the bill. 10 seconds at 1080p costs $0.80 on MAGI-2 and $11.40 on Seedance. The blockout took 4 tweaks in MoviePr3p, so €0.76.\n\n#aivideo #aifilmmaking #magi2 #seedance #higgsfield #moviepr3p #aivideotips #aivideogeneration #aifilm #generativevideo #previs #filmmaking #aicinema #3dblockout #cameramovement #cameramoves #aitools #texttovideo #imagetovideo #aishortfilm #cinematography #filmmakers #aiworkflow #vfx #aiartist #videoproduction #officeslide #fpvshot #onetake #aicreator",
       "beelden": [],
-      "video": "kaia/001-reel-kaia-voice-01-the-oner.mp4",
-      "cover": "kaia/001-reel-kaia-voice-01-the-oner-thumbnail.jpg",
-      "vinger": "1qvad13",
-      "oudId": "reel-kaia-voice-01-the-oner",
+      "video": "kaia/001-reel-kaia-magi-22-slide.mp4",
+      "cover": "kaia/001-reel-kaia-magi-22-slide-thumbnail.jpg",
+      "vinger": "1v4iofu",
+      "oudId": "reel-kaia-magi-22-slide",
       "project": "Kaia",
       "account": "KAIA",
       "username": "ai.shotbreakdowns"
