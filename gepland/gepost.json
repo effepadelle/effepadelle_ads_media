@@ -1921,5 +1921,13 @@
     ],
     "project": "Cardpont",
     "account": "cardpont.offload"
+  },
+  "KAIA:reel-kaia-magi-21-whale": {
+    "wanneer": "2026-11-30T19:30:32.965Z",
+    "media": "18031177460697086",
+    "beelden": [],
+    "video": "kaia/002-reel-kaia-magi-21-whale.mp4",
+    "project": "Kaia",
+    "account": "ai.shotbreakdowns"
   }
 }
