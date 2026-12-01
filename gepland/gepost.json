@@ -1994,5 +1994,14 @@
     "video": "kaia/012-reel-kaia-08-fridge-result.mp4",
     "project": "Kaia",
     "account": "ai.shotbreakdowns"
+  },
+  "CARDPONT:cardpont-pre-8-1": {
+    "wanneer": "2026-12-01T17:00:08.528Z",
+    "media": "18380146705212840",
+    "beelden": [
+      "cardpont/021-cardpont-pre-8-1.jpg"
+    ],
+    "project": "Cardpont",
+    "account": "cardpont.offload"
   }
 }
