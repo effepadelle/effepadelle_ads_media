@@ -1961,5 +1961,22 @@
     "video": "kaia/005-reel-kaia-magi-23-escalator.mp4",
     "project": "Kaia",
     "account": "ai.shotbreakdowns"
+  },
+  "ROKU_FILMS:casino777-02": {
+    "wanneer": "2026-12-01T13:00:54.600Z",
+    "media": "18078788882481210",
+    "beelden": [
+      "roku_films/006-casino777-02/01.jpg",
+      "roku_films/006-casino777-02/02.jpg"
+    ],
+    "project": "ROKU Films",
+    "account": "rokufilms",
+    "nietGetagd": [
+      "nielsschenk",
+      "timdeheer91",
+      "annebekestet",
+      "baas.bram",
+      "vincentpjacobs"
+    ]
   }
 }
