@@ -2011,5 +2011,13 @@
     "video": "kaia/009-reel-kaia-magi-18-frozen.mp4",
     "project": "Kaia",
     "account": "ai.shotbreakdowns"
+  },
+  "KAIA:reel-kaia-magi-25-podium": {
+    "wanneer": "2026-12-01T19:30:29.306Z",
+    "media": "18040147862895518",
+    "beelden": [],
+    "video": "kaia/003-reel-kaia-magi-25-podium.mp4",
+    "project": "Kaia",
+    "account": "ai.shotbreakdowns"
   }
 }
