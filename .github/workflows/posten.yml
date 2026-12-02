@@ -51,6 +51,8 @@ jobs:
           IG_USER__CARDPONT: ${{ secrets.IG_USER__CARDPONT }}
           IG_TOKEN__KAIA: ${{ secrets.IG_TOKEN__KAIA }}
           IG_USER__KAIA: ${{ secrets.IG_USER__KAIA }}
+          IG_TOKEN__REVISIONZ: ${{ secrets.IG_TOKEN__REVISIONZ }}
+          IG_USER__REVISIONZ: ${{ secrets.IG_USER__REVISIONZ }}
           IG_TOKEN__ROKU_FILMS: ${{ secrets.IG_TOKEN__ROKU_FILMS }}
           IG_USER__ROKU_FILMS: ${{ secrets.IG_USER__ROKU_FILMS }}
           # EIND SLEUTELS
