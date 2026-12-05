@@ -1,5 +1,5 @@
 {
-  "gemaakt": "2026-12-05T10:23:58.801Z",
+  "gemaakt": "2026-12-05T10:24:09.263Z",
   "posts": [
     {
       "id": "CARDPONT:PRE 4 · Your folders, on every drive",
@@ -952,6 +952,20 @@
       "project": "Revisionz",
       "account": "REVISIONZ",
       "username": "revisionz.io"
+    },
+    {
+      "id": "KAIA:reel-kaia-magi-49-reclaim",
+      "naam": "MAGI-2 vs Seedance: Reclaim",
+      "wanneer": "2026-12-05T15:00:00+01:00",
+      "caption": "Comment 'MAGI' and I'll send you the step by step.\n\nSame 3D blockout from moviepr3p.com, same three sheets, same prompt. One render in MAGI-2, one in Seedance 2.5. The camera rides an empty baggage belt like a suitcase, takes the bend and lifts off at the last traveller still waiting for his bag. MAGI-2 follows that move just as well.\n\nThe difference is the bill. 10 seconds at 1080p costs $0.80 on MAGI-2 and $11.40 on Seedance. The blockout took 4 tweaks in MoviePr3p, so €0.76.\n\n#aivideo #aifilmmaking #magi2 #seedance #higgsfield #moviepr3p #aivideotips #aivideogeneration #aifilm #generativevideo #previs #filmmaking #aicinema #3dblockout #cameramovement #cameramoves #aitools #texttovideo #imagetovideo #aishortfilm #cinematography #filmmakers #aiworkflow #vfx #aiartist #videoproduction #airport #travelhumor #onetake #aicreator",
+      "beelden": [],
+      "video": "kaia/001-reel-kaia-magi-49-reclaim.mp4",
+      "cover": "kaia/001-reel-kaia-magi-49-reclaim-thumbnail.jpg",
+      "vinger": "e6z6t4",
+      "oudId": "reel-kaia-magi-49-reclaim",
+      "project": "Kaia",
+      "account": "KAIA",
+      "username": "ai.shotbreakdowns"
     },
     {
       "id": "KAIA:reel-kaia-14-ropes-result",
