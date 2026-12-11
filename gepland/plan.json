@@ -1,5 +1,5 @@
 {
-  "gemaakt": "2026-12-11T21:57:55.595Z",
+  "gemaakt": "2026-12-11T22:12:24.149Z",
   "posts": [
     {
       "id": "CARDPONT:PRE 4 · Your folders, on every drive",
@@ -1261,62 +1261,6 @@
       "username": "revisionz.io"
     },
     {
-      "id": "ROKU_FILMS:foto-49-mv0jdepp",
-      "naam": "FOOTAGE.00_00_09_09.Still004",
-      "wanneer": "2026-12-08T15:00:00+01:00",
-      "caption": "Comment 'ATTENTION' and we'll send over a full breakdown of the process.\n\nAttention, a spec commercial. Two dogs, two people, a living room and a garden. Fourteen takes in total.\n\nUnder the film you can see which character and location sheets each shot used.\n\n#rokufilms #aifilm #aivideo #generativeai #aicommercial #higgsfield #claudeai #aifilmmaking #filmmaking #behindthescenes #productioncompany #amsterdam #charactersheet #speccommercial",
-      "beelden": [],
-      "video": "roku_films/001-foto-49-mv0jdepp.mp4",
-      "cover": "roku_films/001-foto-49-mv0jdepp-thumbnail.jpg",
-      "vinger": "v2llsa",
-      "oudId": "foto-49-mv0jdepp",
-      "project": "ROKU Films",
-      "account": "ROKU_FILMS",
-      "username": "rokufilms"
-    },
-    {
-      "id": "ROKU_FILMS:foto-53-mw0lemlx-dup-54",
-      "naam": "Hyperrealistic-live-action-footage-indi-5 (kopie)",
-      "wanneer": "2026-12-09T15:00:00+01:00",
-      "caption": "A short test film: a red convertible on a mountain road, a woman at the wheel and her poodle next to her. No client and nothing shot on location. We wrote it the way we would write a scene for a shoot, and every frame was made with AI.\n\nThe car, the road and both characters each started as a sheet, so they stay the same from shot to shot. The camera moves were blocked out in 3D first.\n\n#rokufilms #aifilm #aivideo #generativeai #aicommercial #aishortfilm #higgsfield #claudeai #filmproduction #productioncompany #cinematography #amsterdam",
-      "beelden": [],
-      "video": "roku_films/002-foto-53-mw0lemlx-dup-54.mp4",
-      "cover": "roku_films/002-foto-53-mw0lemlx-dup-54-thumbnail.jpg",
-      "vinger": "14t2f64",
-      "oudId": "foto-53-mw0lemlx-dup-54",
-      "project": "ROKU Films",
-      "account": "ROKU_FILMS",
-      "username": "rokufilms"
-    },
-    {
-      "id": "ROKU_FILMS:foto-53-mw0lemlx",
-      "naam": "Hyperrealistic-live-action-footage-indi-5",
-      "wanneer": "2026-12-10T15:00:00+01:00",
-      "caption": "Comment '3D' and we'll send over a full breakdown of the process.\n\nTop: the 3D blockout we made in moviepr3p.com, for €2,40. Bottom: the final film, generated in Higgsfield via Claude. That took six generations, drafts included, for €21,60 in total.\n\nBefore we spend real credits, every shot gets blocked out in 3D: where the car is, where the camera goes and how fast. That MP4 goes into the video model together with the sheets, so the first generation already follows the move.\n\n#rokufilms #aifilm #aivideo #previs #3dprevis #3dblockout #moviepr3p #higgsfield #claudeai #generativeai #aifilmmaking #filmmaking #cinematography #cameramovement #behindthescenes #productioncompany #amsterdam",
-      "beelden": [],
-      "video": "roku_films/003-foto-53-mw0lemlx.mp4",
-      "cover": "roku_films/003-foto-53-mw0lemlx-thumbnail.jpg",
-      "vinger": "scqosj",
-      "oudId": "foto-53-mw0lemlx",
-      "project": "ROKU Films",
-      "account": "ROKU_FILMS",
-      "username": "rokufilms"
-    },
-    {
-      "id": "ROKU_FILMS:foto-53-mw0lemlx-dup-54-dup-56",
-      "naam": "Hyperrealistic-live-action-footage-indi-5 (kopie) (kopie)",
-      "wanneer": "2026-12-11T15:00:00+01:00",
-      "caption": "Comment 'SHEETS' and we'll send over a full breakdown of the process.\n\nFour images did most of the work in this film: a sheet for the woman, one for the poodle, one for the road and one for the car. Every shot was generated against those four, which is why the car keeps its colour and the dog stays the same dog.\n\nUnder the film you can see which sheets each shot used.\n\n#rokufilms #aifilm #aivideo #charactersheet #consistentcharacters #higgsfield #claudeai #generativeai #aifilmmaking #aiworkflow #filmmaking #cinematography #behindthescenes #productioncompany #amsterdam",
-      "beelden": [],
-      "video": "roku_films/004-foto-53-mw0lemlx-dup-54-dup-56.mp4",
-      "cover": "roku_films/004-foto-53-mw0lemlx-dup-54-dup-56-thumbnail.jpg",
-      "vinger": "1qvg1gl",
-      "oudId": "foto-53-mw0lemlx-dup-54-dup-56",
-      "project": "ROKU Films",
-      "account": "ROKU_FILMS",
-      "username": "rokufilms"
-    },
-    {
       "id": "KAIA:reel-kaia-magi-74-carwash",
       "naam": "MAGI-2: Car Wash",
       "wanneer": "2026-12-11T22:00:00+01:00",
@@ -1637,6 +1581,126 @@
       "project": "Kaia",
       "account": "KAIA",
       "username": "ai.shotbreakdowns"
+    },
+    {
+      "id": "ROKU_FILMS:roku-werkwijze-03-preproductie",
+      "naam": "Pre-production: crew, cast, locations",
+      "wanneer": "2026-12-12T12:00:00+01:00",
+      "caption": "We made a few new visuals for the website and used AI for them, including this one for the pre-production page.\n\nIt is the board we actually work with on a job: crew, cast, locations, all pinned next to each other until it starts to make sense. It is just meant to show what the process looks like before we get to a set.\n\nThe rest is on www.rokufilms.com\n\n#rokufilms #preproduction #commercialproduction #productionservices #filmproduction #lineproducer #productionmanager #casting #locationscouting #recce #tvc #commercial #adproduction #behindthescenes #aiimagery #dutchfilm #filmcrew",
+      "beelden": [],
+      "video": "roku_films/001-roku-werkwijze-03-preproductie.mp4",
+      "cover": "roku_films/001-roku-werkwijze-03-preproductie-thumbnail.jpg",
+      "vinger": "44pd6v",
+      "oudId": "roku-werkwijze-03-preproductie",
+      "project": "ROKU Films",
+      "account": "ROKU_FILMS",
+      "username": "rokufilms"
+    },
+    {
+      "id": "ROKU_FILMS:roku-werkwijze-05-post",
+      "naam": "Post: edit, sound, grade",
+      "wanneer": "2026-12-12T17:00:00+01:00",
+      "caption": "Another visual we made with AI for the website, this one for the post page: edit, sound and grade.\n\nAnd for the real post people: yes, this is a caricature. One guy at a mixing desk with a grading panel and a timeline next to him, in one room, at the same time. In real life that is three jobs, three rooms and usually three different weeks. Nobody works like this. Handy for one image though.\n\nWe do keep post in house, so the grade knows what the edit was going for and the sound mix is not something we start thinking about at the end.\n\nThe rest is on rokufilms.com\n\n#post #postproduction #editing #filmediting #colorgrading #colorgrade #soundmix #sounddesign #commercialproduction #filmproduction #productioncompany #advertising #tvc #behindthescenes #filmmaking #aiimagery #rokufilms",
+      "beelden": [],
+      "video": "roku_films/002-roku-werkwijze-05-post.mp4",
+      "cover": "roku_films/002-roku-werkwijze-05-post-thumbnail.jpg",
+      "vinger": "1af2ltx",
+      "oudId": "roku-werkwijze-05-post",
+      "project": "ROKU Films",
+      "account": "ROKU_FILMS",
+      "username": "rokufilms"
+    },
+    {
+      "id": "ROKU_FILMS:foto-57-mw4rp7qf",
+      "naam": "OVERHEAD_FINAL",
+      "wanneer": "2026-12-13T12:00:00+01:00",
+      "caption": "Comment 'OVERHEAD' and we'll send over a full breakdown of the process.\n\nTop: the 3D blockout in MoviePr3p. Bottom: the final shot, generated with Seedance 2.5 via Claude.\n\nThe blockout goes into the video model together with the sheets, so the first generation already follows the camera move.\n\nThe film itself is a commercial for Overhead, our own app for recce photos and shot planning. It's on the App Store.\n\n#rokufilms #aifilm #aivideo #generativeai #aicommercial #higgsfield #claudeai #aifilmmaking #filmmaking #behindthescenes #productioncompany #amsterdam #previs #3dblockout #moviepr3p #seedance",
+      "beelden": [],
+      "video": "roku_films/003-foto-57-mw4rp7qf.mp4",
+      "cover": "roku_films/003-foto-57-mw4rp7qf-thumbnail.jpg",
+      "vinger": "1rmgwe7",
+      "oudId": "foto-57-mw4rp7qf",
+      "project": "ROKU Films",
+      "account": "ROKU_FILMS",
+      "username": "rokufilms"
+    },
+    {
+      "id": "ROKU_FILMS:foto-58-mw4rpfqf",
+      "naam": "OVERHEAD_FINAL",
+      "wanneer": "2026-12-13T17:00:00+01:00",
+      "caption": "Comment 'OVERHEAD' and we'll send over a full breakdown of the process.\n\nEvery camera move starts as a simple 3D scene in MoviePr3p: the table, the lens and the move. That blockout is the reference for the final shot in Seedance 2.5.\n\nThe film itself is a commercial for Overhead, our own app for recce photos and shot planning. It's on the App Store.\n\n#rokufilms #aifilm #aivideo #generativeai #aicommercial #higgsfield #claudeai #aifilmmaking #filmmaking #behindthescenes #productioncompany #amsterdam #previs #3dblockout #moviepr3p #seedance #cameramovement",
+      "beelden": [],
+      "video": "roku_films/004-foto-58-mw4rpfqf.mp4",
+      "cover": "roku_films/004-foto-58-mw4rpfqf-thumbnail.jpg",
+      "vinger": "1tuu0wj",
+      "oudId": "foto-58-mw4rpfqf",
+      "project": "ROKU Films",
+      "account": "ROKU_FILMS",
+      "username": "rokufilms"
+    },
+    {
+      "id": "ROKU_FILMS:foto-59-mw4rpykt",
+      "naam": "OVERHEAD_FINAL",
+      "wanneer": "2026-12-14T12:00:00+01:00",
+      "caption": "Comment 'OVERHEAD' and we'll send over a full breakdown of the process.\n\nSix sheets for one film: the director, the producer, the DOP, the location, the iPad and the lights. Every shot was generated against them, so everything stays the same from start to finish.\n\nUnder the film you can see which sheet belongs to which moment.\n\nThe film itself is a commercial for Overhead, our own app for recce photos and shot planning. It's on the App Store.\n\n#rokufilms #aifilm #aivideo #generativeai #aicommercial #higgsfield #claudeai #aifilmmaking #filmmaking #behindthescenes #productioncompany #amsterdam #charactersheet #consistentcharacters #seedance",
+      "beelden": [],
+      "video": "roku_films/005-foto-59-mw4rpykt.mp4",
+      "cover": "roku_films/005-foto-59-mw4rpykt-thumbnail.jpg",
+      "vinger": "1dc2iwj",
+      "oudId": "foto-59-mw4rpykt",
+      "project": "ROKU Films",
+      "account": "ROKU_FILMS",
+      "username": "rokufilms"
+    },
+    {
+      "id": "ROKU_FILMS:bob-v2-06",
+      "naam": "BOB_V2 still 06",
+      "wanneer": "2026-12-14T17:00:00+01:00",
+      "caption": "Comment 'BOB' and we'll send over a full breakdown of the process.\n\nBob's Padel Club, a commercial for EffePadelle. 17 shots, three characters and six locations, made with Higgsfield and Claude. The voice-over was recorded in ElevenLabs.\n\nTop right you can see which scene is playing and how many takes it took.\n\n#rokufilms #aifilm #aivideo #generativeai #aicommercial #higgsfield #claudeai #aifilmmaking #filmmaking #behindthescenes #productioncompany #amsterdam #elevenlabs #effepadelle #padel",
+      "beelden": [],
+      "video": "roku_films/006-bob-v2-06.mp4",
+      "cover": "roku_films/006-bob-v2-06-thumbnail.jpg",
+      "vinger": "ywbdne",
+      "oudId": "bob-v2-06",
+      "project": "ROKU Films",
+      "account": "ROKU_FILMS",
+      "username": "rokufilms"
+    },
+    {
+      "id": "ROKU_FILMS:roku-werkwijze-05-post~story1",
+      "soort": "story",
+      "naam": "Post: edit, sound, grade, story 1",
+      "wanneer": "2026-12-12T12:00:00+01:00",
+      "caption": "",
+      "beelden": [
+        "roku_films/story-roku-werkwijze-05-post-1.jpg"
+      ],
+      "tags": [
+        "suzy.azami",
+        "kuipers"
+      ],
+      "oudId": "roku-werkwijze-05-post~story1",
+      "project": "ROKU Films",
+      "account": "ROKU_FILMS",
+      "username": "rokufilms"
+    },
+    {
+      "id": "ROKU_FILMS:bob-v2-06~story1",
+      "soort": "story",
+      "naam": "BOB_V2 still 06, story 1",
+      "wanneer": "2026-12-14T12:00:00+01:00",
+      "caption": "",
+      "beelden": [
+        "roku_films/story-bob-v2-06-1.jpg"
+      ],
+      "tags": [
+        "suzy.azami",
+        "kuipers"
+      ],
+      "oudId": "bob-v2-06~story1",
+      "project": "ROKU Films",
+      "account": "ROKU_FILMS",
+      "username": "rokufilms"
     }
   ]
 }
