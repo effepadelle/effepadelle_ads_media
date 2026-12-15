@@ -2930,5 +2930,22 @@
     "video": "kaia/009-reel-kaia-18-washline-result.mp4",
     "project": "Kaia",
     "account": "ai.shotbreakdowns"
+  },
+  "CARDPONT:cardpont-foto-33": {
+    "wanneer": "2026-12-15T17:00:11.549Z",
+    "media": "17983735182169265",
+    "beelden": [
+      "cardpont/026-cardpont-foto-33.jpg"
+    ],
+    "project": "Cardpont",
+    "account": "cardpont.offload"
+  },
+  "REVISIONZ:reel-revz-shake-it-up-12-desktop-app": {
+    "wanneer": "2026-12-15T17:00:44.309Z",
+    "media": "17960291040312783",
+    "beelden": [],
+    "video": "revisionz/004-reel-revz-shake-it-up-12-desktop-app.mp4",
+    "project": "Revisionz",
+    "account": "revisionz.io"
   }
 }
