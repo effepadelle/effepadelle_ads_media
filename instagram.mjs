@@ -269,12 +269,12 @@ async function plaats(post, cred) {
   const FILM = 600;
 
   /* Een reel: de film en de thumbnail die jij in de planner maakte, als
-     cover. Alleen bij een expliciete keuze voor alleenReels gaat een
-     gewone reel uitsluitend naar het tabblad Reels. */
+     cover. share_to_feed, anders staat hij alleen onder Reels en klopt je
+     raster niet meer met je profiel. */
   if (post.video) {
     log("  reel: " + link(post.video) + (post.cover ? "\n  cover: " + link(post.cover) : ""));
     const velden = { media_type: "REELS", video_url: link(post.video),
-                     caption: post.caption || "", share_to_feed: post.alleenReels === true ? "false" : "true" };
+                     caption: post.caption || "", share_to_feed: "true" };
     if (post.cover) velden.cover_url = link(post.cover);
     /* Een trial reel: eerst alleen naar mensen die je niet volgen. Geen
        share_to_feed, want hij hoort juist niet bij je volgers. Doorzetten
