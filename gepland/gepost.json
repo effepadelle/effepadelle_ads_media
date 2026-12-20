@@ -3333,5 +3333,29 @@
     "video": "kaia/023-reel-kaia-12-domino-curious.mp4",
     "project": "Kaia",
     "account": "ai.shotbreakdowns"
+  },
+  "KAIA:reel-kaia-magi-106-cans": {
+    "wanneer": "2026-12-20T14:49:19.258Z",
+    "media": "18122867969588177",
+    "beelden": [],
+    "video": "kaia/003-reel-kaia-magi-106-cans.mp4",
+    "project": "Kaia",
+    "account": "ai.shotbreakdowns"
+  },
+  "KAIA:reel-kaia-magi-107-cabin": {
+    "wanneer": "2026-12-20T14:49:45.978Z",
+    "media": "18114576158240020",
+    "beelden": [],
+    "video": "kaia/002-reel-kaia-magi-107-cabin.mp4",
+    "project": "Kaia",
+    "account": "ai.shotbreakdowns"
+  },
+  "KAIA:reel-kaia-magi-108-booth": {
+    "wanneer": "2026-12-20T14:50:16.408Z",
+    "media": "17918451768578505",
+    "beelden": [],
+    "video": "kaia/001-reel-kaia-magi-108-booth.mp4",
+    "project": "Kaia",
+    "account": "ai.shotbreakdowns"
   }
 }
