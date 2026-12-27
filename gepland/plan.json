@@ -1,5 +1,5 @@
 {
-  "gemaakt": "2026-12-23T23:19:36.427Z",
+  "gemaakt": "2026-12-27T14:00:13.833Z",
   "posts": [
     {
       "id": "CARDPONT:PRE 4 · Your folders, on every drive",
@@ -1483,6 +1483,19 @@
       "project": "ROKU Films",
       "account": "ROKU_FILMS",
       "username": "rokufilms"
+    },
+    {
+      "id": "EFFEPADELLE:reel-effepadelle-clubfilm-en",
+      "naam": "Clubfilm (EN, 4:55)",
+      "wanneer": "2026-12-27T19:00:00+01:00",
+      "caption": "Running a padel tournament as a club? Here is the whole day in five minutes.\n\nYou create the tournament and share one link. Players sign up through it, or the company pays for everyone in one go. The app makes the schedule, runs the timer and keeps the standings live on everyone's phone. At the end the winner is clear, and the money is already on the club's account.\n\nNo subscription, no contract. Players pay €1 for the app plus the payment costs; you decide what the club earns per player.\n\nRequest a club account: effepadelle.com/club\n\n#padel #padelclub #padeltournament #padellife #corporateevents #teambuilding",
+      "beelden": [],
+      "video": "effepadelle/001-reel-effepadelle-clubfilm-en.mp4",
+      "cover": "effepadelle/001-reel-effepadelle-clubfilm-en-thumbnail.jpg",
+      "vinger": "1ro68x0",
+      "oudId": "reel-effepadelle-clubfilm-en",
+      "project": "EffePadelle",
+      "account": "EFFEPADELLE"
     }
   ]
 }
