@@ -3577,5 +3577,22 @@
     "video": "revisionz/013-reel-revz-light-it-up-23-resolve.mp4",
     "project": "Revisionz",
     "account": "revisionz.io"
+  },
+  "CARDPONT:cardpont-foto-05": {
+    "wanneer": "2026-12-27T17:00:11.632Z",
+    "media": "18193316266420414",
+    "beelden": [
+      "cardpont/030-cardpont-foto-05.jpg"
+    ],
+    "project": "Cardpont",
+    "account": "cardpont.offload"
+  },
+  "REVISIONZ:reel-revz-confident-24-markers": {
+    "wanneer": "2026-12-27T17:00:35.450Z",
+    "media": "18148344037612837",
+    "beelden": [],
+    "video": "revisionz/014-reel-revz-confident-24-markers.mp4",
+    "project": "Revisionz",
+    "account": "revisionz.io"
   }
 }
