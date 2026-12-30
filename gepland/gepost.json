@@ -3720,5 +3720,21 @@
     "video": "kaia/001-reel-kaia-magi-116-foosball.mp4",
     "project": "Kaia",
     "account": "ai.shotbreakdowns"
+  },
+  "KAIA:reel-kaia-25-soundhole-result": {
+    "wanneer": "2026-12-30T23:24:31.113Z",
+    "media": "18104403848097328",
+    "beelden": [],
+    "video": "kaia/002-reel-kaia-25-soundhole-result.mp4",
+    "project": "Kaia",
+    "account": "ai.shotbreakdowns"
+  },
+  "REVISIONZ:reel-revz-shake-it-up-27-deadline": {
+    "wanneer": "2026-12-30T23:25:08.628Z",
+    "media": "18110135411368863",
+    "beelden": [],
+    "video": "revisionz/008-reel-revz-shake-it-up-27-deadline.mp4",
+    "project": "Revisionz",
+    "account": "revisionz.io"
   }
 }
