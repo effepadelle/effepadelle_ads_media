@@ -1,5 +1,5 @@
 {
-  "gemaakt": "2027-01-01T18:23:54.611Z",
+  "gemaakt": "2027-01-02T08:23:44.091Z",
   "posts": [
     {
       "id": "CARDPONT:PRE 4 · Your folders, on every drive",
@@ -937,15 +937,15 @@
       "username": "revisionz.io"
     },
     {
-      "id": "KAIA:reel-kaia-magi-119-vault",
-      "naam": "MAGI-2: Vault",
-      "wanneer": "2027-01-01T20:30:00+01:00",
-      "caption": "Comment 'MAGI' and I'll send you the step by step.\n\nSame 3D blockout from moviepr3p.com, same three sheets, same prompt. One render in MAGI-2, one in Happy Wan, the new model on Higgsfield. The camera waits inside a bank vault while the round steel door swings open, then glides out through the doorway to the manager checking her pocket watch. MAGI-2 follows that move just as well.\n\nThe difference is the bill. 10 seconds at 1080p costs $0.80 on MAGI-2 and $1.68 on Happy Wan. The blockout took 2 tweaks in MoviePr3p, so €0.38.\n\n#aivideo #aifilmmaking #magi2 #happywan #higgsfield #moviepr3p #aivideotips #aivideogeneration #aifilm #generativevideo #previs #filmmaking #aicinema #3dblockout #cameramovement #cameramoves #aitools #texttovideo #imagetovideo #aishortfilm #cinematography #filmmakers #aiworkflow #vfx #aiartist #videoproduction #bankvault #productiondesign #indiefilm #aicreator",
+      "id": "KAIA:reel-kaia-vs-01-gather",
+      "naam": "Muse vs Happy Wan: Gather",
+      "wanneer": "2027-01-02T11:00:00+01:00",
+      "caption": "Comment 'MUSE' and I'll send you the step by step.\n\nSame 3D blockout from moviepr3p.com, same three sheets, same prompt. One render in Muse 2.0, one in Happy Wan. The camera starts over the glassblower's shoulder, circles the molten glass on the end of her blowpipe and lands on her face. Both models follow that move. Muse makes the glass glow like it just came out of the furnace and ends closer on her face. Happy Wan keeps the end frame of the 3D.\n\nThe difference is the bill. 10 seconds costs $0.32 on Muse 2.0 at 720p and $1.68 on Happy Wan at 1080p. The blockout took 2 tweaks in MoviePr3p, so €0.38.\n\n#aivideo #aifilmmaking #muse #museai #happywan #higgsfield #moviepr3p #aivideotips #aivideogeneration #aifilm #generativevideo #previs #filmmaking #aicinema #3dblockout #cameramovement #cameramoves #aitools #texttovideo #imagetovideo #aishortfilm #cinematography #filmmakers #aiworkflow #vfx #aiartist #videoproduction #glassblowing #productiondesign #aicreator",
       "beelden": [],
-      "video": "kaia/001-reel-kaia-magi-119-vault.mp4",
-      "cover": "kaia/001-reel-kaia-magi-119-vault-thumbnail.jpg",
-      "vinger": "8pwdyj",
-      "oudId": "reel-kaia-magi-119-vault",
+      "video": "kaia/001-reel-kaia-vs-01-gather.mp4",
+      "cover": "kaia/001-reel-kaia-vs-01-gather-thumbnail.jpg",
+      "vinger": "1f94q61",
+      "oudId": "reel-kaia-vs-01-gather",
       "project": "Kaia",
       "account": "KAIA",
       "username": "ai.shotbreakdowns"
