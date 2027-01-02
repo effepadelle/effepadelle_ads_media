@@ -3800,5 +3800,13 @@
     "video": "kaia/001-reel-kaia-vs-01-gather.mp4",
     "project": "Kaia",
     "account": "ai.shotbreakdowns"
+  },
+  "KAIA:reel-kaia-vs-02-bridge": {
+    "wanneer": "2027-01-02T14:01:31.700Z",
+    "media": "18186695935427497",
+    "beelden": [],
+    "video": "kaia/001-reel-kaia-vs-02-bridge.mp4",
+    "project": "Kaia",
+    "account": "ai.shotbreakdowns"
   }
 }
