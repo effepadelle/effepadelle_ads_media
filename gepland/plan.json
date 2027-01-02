@@ -1,5 +1,5 @@
 {
-  "gemaakt": "2027-01-02T08:23:44.091Z",
+  "gemaakt": "2027-01-02T12:30:31.864Z",
   "posts": [
     {
       "id": "CARDPONT:PRE 4 · Your folders, on every drive",
@@ -937,15 +937,15 @@
       "username": "revisionz.io"
     },
     {
-      "id": "KAIA:reel-kaia-vs-01-gather",
-      "naam": "Muse vs Happy Wan: Gather",
-      "wanneer": "2027-01-02T11:00:00+01:00",
-      "caption": "Comment 'MUSE' and I'll send you the step by step.\n\nSame 3D blockout from moviepr3p.com, same three sheets, same prompt. One render in Muse 2.0, one in Happy Wan. The camera starts over the glassblower's shoulder, circles the molten glass on the end of her blowpipe and lands on her face. Both models follow that move. Muse makes the glass glow like it just came out of the furnace and ends closer on her face. Happy Wan keeps the end frame of the 3D.\n\nThe difference is the bill. 10 seconds costs $0.32 on Muse 2.0 at 720p and $1.68 on Happy Wan at 1080p. The blockout took 2 tweaks in MoviePr3p, so €0.38.\n\n#aivideo #aifilmmaking #muse #museai #happywan #higgsfield #moviepr3p #aivideotips #aivideogeneration #aifilm #generativevideo #previs #filmmaking #aicinema #3dblockout #cameramovement #cameramoves #aitools #texttovideo #imagetovideo #aishortfilm #cinematography #filmmakers #aiworkflow #vfx #aiartist #videoproduction #glassblowing #productiondesign #aicreator",
+      "id": "KAIA:reel-kaia-vs-02-bridge",
+      "naam": "MiniMax H3 vs Happy Wan: Bridge",
+      "wanneer": "2027-01-02T15:00:00+01:00",
+      "caption": "Comment 'H3' and I'll send you the step by step.\n\nSame 3D blockout from moviepr3p.com, same three sheets, same prompt, this time in an animation style. One render in MiniMax H3, one in Happy Wan. The camera starts high above the forest beside a rope bridge, swoops down onto the planks and glides to the carpenter at the end. MiniMax H3 plays the action best: she taps the post with her mallet and salutes with it. Happy Wan starts high like the 3D and keeps its framing, but skips the taps.\n\n10 seconds costs $0.64 on MiniMax H3 at 2K and $1.68 on Happy Wan at 1080p. The blockout took 4 tweaks in MoviePr3p, so €0.76.\n\n#aivideo #aifilmmaking #minimax #minimaxh3 #happywan #higgsfield #moviepr3p #3danimation #aianimation #aivideotips #aivideogeneration #aifilm #generativevideo #previs #filmmaking #aicinema #3dblockout #cameramovement #cameramoves #aitools #texttovideo #imagetovideo #aishortfilm #cinematography #animation #aiworkflow #vfx #aicreator #treehouse #videoproduction",
       "beelden": [],
-      "video": "kaia/001-reel-kaia-vs-01-gather.mp4",
-      "cover": "kaia/001-reel-kaia-vs-01-gather-thumbnail.jpg",
-      "vinger": "1f94q61",
-      "oudId": "reel-kaia-vs-01-gather",
+      "video": "kaia/001-reel-kaia-vs-02-bridge.mp4",
+      "cover": "kaia/001-reel-kaia-vs-02-bridge-thumbnail.jpg",
+      "vinger": "1angrp7",
+      "oudId": "reel-kaia-vs-02-bridge",
       "project": "Kaia",
       "account": "KAIA",
       "username": "ai.shotbreakdowns"
